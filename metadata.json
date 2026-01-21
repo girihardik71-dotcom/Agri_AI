@@ -1,0 +1,7 @@
+{
+  "name": "PlantSense AI Health Diagnostic",
+  "description": "A sophisticated AI-powered plant health analyzer that uses Gemini to diagnose diseases, pests, and nutrient issues from images and descriptions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
